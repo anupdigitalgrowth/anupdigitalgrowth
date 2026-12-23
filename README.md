@@ -134,7 +134,7 @@ AUDIENCE → STRATEGY → CONTENT → MEASUREMENT
 | [Indian Digital Growth](https://idg.indiandigitalgrowth.workers.dev/) | Website development, SEO and digital marketing | Personal initiative |
 | TrueSkillZone | Learning resources and subscription-based platform | In development |
 | SocialPilot AI Studio | AI-assisted content and social media management | In development |
-| Digital Study Notes | Educational resources and community building | Personal initiative |
+| [Digital Study Notes](https://payhip.com/DigitalStudynote) | Educational resources and community building | Personal initiative |
 
 ---
 
