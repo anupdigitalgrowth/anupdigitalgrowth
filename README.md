@@ -6,7 +6,7 @@
 
 Building practical marketing projects, websites and AI-assisted workflows.
 
-[LinkedIn](https://www.linkedin.com/in/ak-neteng/) · [Project Portfolio](https://github.com/anupdigitalgrowth/Portfolio) · [Email](mailto:anupkumarsingh595@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/ak-neteng/) · [Live Portfolio](https://anupdigitalgrowth.github.io/Portfolio/) · [GitHub Projects](https://github.com/anupdigitalgrowth/Portfolio) · [Email](mailto:anupkumarsingh595@gmail.com)
 
 ![Digital Marketing](https://img.shields.io/badge/Digital_Marketing-2563EB?style=flat-square)
 ![AI Automation](https://img.shields.io/badge/AI_Automation-0D9488?style=flat-square)
@@ -24,7 +24,7 @@ I am interested in entry-level digital marketing roles, internships, freelance p
 
 | Project | What it demonstrates | Status |
 | :--- | :--- | :--- |
-| [Personal Portfolio](https://github.com/anupdigitalgrowth/Portfolio) | Personal branding, web development and project documentation | Portfolio project |
+| [Personal Portfolio](https://github.com/anupdigitalgrowth/Portfolio) · [Live Demo](https://anupdigitalgrowth.github.io/Portfolio/) | Personal branding, web development and project documentation | Portfolio project |
 | [SEO Blog Website](https://github.com/anupdigitalgrowth/SEO-Blog-Website) | WordPress, content marketing and on-page SEO | Local development project |
 | [WordPress IT Learning Platform](https://github.com/anupdigitalgrowth/wordpress-it-learning-platform) | Educational website design, WordPress and content strategy | Portfolio project |
 | [Complete SEO Audit & Optimization](https://github.com/anupdigitalgrowth/complete-seo-audit-optimization) | Technical SEO audit structure, keyword research and optimization planning | Framework in development |
@@ -73,5 +73,6 @@ I focus on understanding the audience, creating relevant content, documenting pr
 ## Connect
 
 - [LinkedIn](https://www.linkedin.com/in/ak-neteng/)
+- [Live Portfolio Website](https://anupdigitalgrowth.github.io/Portfolio/)
 - [GitHub Portfolio](https://github.com/anupdigitalgrowth/Portfolio)
 - [Email](mailto:anupkumarsingh595@gmail.com)
