@@ -1,78 +1,192 @@
 <div align="center">
 
-# Anup Kumar Singh
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=245&color=0:0B1F3A,55:1D4ED8,100:0891B2&text=ANUP%20KUMAR%20SINGH&fontSize=45&fontColor=FFFFFF&fontAlignY=39&desc=Digital%20Marketing%20%7C%20AI%20%7C%20Web%20Technology&descSize=17&descAlignY=61" alt="Anup Kumar Singh — Digital Marketing, AI and Web Technology" />
 
-**BCA Student | Digital Marketing & AI | SEO, Content & Web Development**
+# Digital Marketing & AI Portfolio
 
-Building practical marketing projects, websites and AI-assisted workflows.
+**BCA Student · SEO & Content Marketing · AI-Assisted Workflows · Web Development**
 
-[LinkedIn](https://www.linkedin.com/in/ak-neteng/) · [Live Portfolio](https://anupdigitalgrowth.github.io/Portfolio/) · [GitHub Projects](https://github.com/anupdigitalgrowth/Portfolio) · [Email](mailto:anupkumarsingh595@gmail.com)
+Creating practical digital solutions through marketing, technology and continuous learning.
 
-![Digital Marketing](https://img.shields.io/badge/Digital_Marketing-2563EB?style=flat-square)
-![AI Automation](https://img.shields.io/badge/AI_Automation-0D9488?style=flat-square)
-![Open to opportunities](https://img.shields.io/badge/Open_to_Opportunities-16A34A?style=flat-square)
+<a href="https://anupdigitalgrowth.github.io/Portfolio/"><img src="https://img.shields.io/badge/Live_Portfolio-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Live Portfolio" /></a>
+<a href="https://www.linkedin.com/in/ak-neteng/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://github.com/anupdigitalgrowth?tab=repositories"><img src="https://img.shields.io/badge/Projects-181717?style=for-the-badge&logo=github&logoColor=white" alt="Projects" /></a>
+<a href="mailto:anupkumarsingh595@gmail.com"><img src="https://img.shields.io/badge/Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Contact" /></a>
 
 </div>
 
+---
+
 ## About Me
 
-I am a Bachelor of Computer Applications (BCA) student developing practical experience in digital marketing, SEO, content strategy and AI-assisted marketing. I combine my technical background with creative and analytical thinking to build useful digital solutions.
+I'm **Anup Kumar Singh**, a Bachelor of Computer Applications (BCA) student building practical experience in digital marketing, SEO, social media and AI-powered workflows.
 
-I am interested in entry-level digital marketing roles, internships, freelance projects and professional collaborations.
+I combine marketing strategy, creative content and technical skills to build useful websites, educational campaigns and digital tools.
+
+- **Currently working on:** educational content marketing and AI-assisted marketing projects.
+- **Career focus:** digital marketing, SEO, social media, AI automation and marketing analytics.
+- **Open to:** internships, entry-level roles, freelance projects and collaborations.
 
 ## Featured Projects
 
-| Project | What it demonstrates | Status |
-| :--- | :--- | :--- |
-| [Personal Portfolio](https://github.com/anupdigitalgrowth/Portfolio) · [Live Demo](https://anupdigitalgrowth.github.io/Portfolio/) | Personal branding, web development and project documentation | Portfolio project |
-| [SEO Blog Website](https://github.com/anupdigitalgrowth/SEO-Blog-Website) | WordPress, content marketing and on-page SEO | Local development project |
-| [WordPress IT Learning Platform](https://github.com/anupdigitalgrowth/wordpress-it-learning-platform) | Educational website design, WordPress and content strategy | Portfolio project |
-| [Complete SEO Audit & Optimization](https://github.com/anupdigitalgrowth/complete-seo-audit-optimization) | Technical SEO audit structure, keyword research and optimization planning | Framework in development |
-| [Complete Digital Marketing](https://github.com/anupdigitalgrowth/complete-digital-marketing) | Structured learning resources for marketing and AI | Learning repository |
-| [SEO Website Health Checker](https://github.com/anupdigitalgrowth/seo-audit-website-health-checker) | Planned website health and SEO analysis tool | Early-stage project |
+<table width="100%">
+<tr>
+<td width="50%" valign="top">
+<h3>Personal Portfolio</h3>
+<p><img src="https://img.shields.io/badge/Portfolio_project-2563EB?style=flat-square" alt="Portfolio project" /></p>
+<p>Personal branding, responsive web development and project documentation.</p>
+<p><a href="https://github.com/anupdigitalgrowth/Portfolio"><b>View repository</b></a> &nbsp;·&nbsp; <a href="https://anupdigitalgrowth.github.io/Portfolio/"><b>Live demo</b></a></p>
+</td>
+<td width="50%" valign="top">
+<h3>SEO Blog Website</h3>
+<p><img src="https://img.shields.io/badge/Local_project-0D9488?style=flat-square" alt="Local project" /></p>
+<p>WordPress blog, search-friendly content and on-page optimization.</p>
+<p><a href="https://github.com/anupdigitalgrowth/SEO-Blog-Website"><b>View repository</b></a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3>WordPress IT Learning Platform</h3>
+<p><img src="https://img.shields.io/badge/Portfolio_project-2563EB?style=flat-square" alt="Portfolio project" /></p>
+<p>Educational website design, resource organization and content strategy.</p>
+<p><a href="https://github.com/anupdigitalgrowth/wordpress-it-learning-platform"><b>View repository</b></a></p>
+</td>
+<td width="50%" valign="top">
+<h3>SEO Audit & Optimization</h3>
+<p><img src="https://img.shields.io/badge/In_development-D97706?style=flat-square" alt="In development" /></p>
+<p>Technical audit framework, keyword research and SEO improvement planning.</p>
+<p><a href="https://github.com/anupdigitalgrowth/complete-seo-audit-optimization"><b>View repository</b></a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3>Complete Digital Marketing</h3>
+<p><img src="https://img.shields.io/badge/Learning_resource-7C3AED?style=flat-square" alt="Learning resource" /></p>
+<p>Structured resources for SEO, social media, marketing analytics and AI.</p>
+<p><a href="https://github.com/anupdigitalgrowth/complete-digital-marketing"><b>View repository</b></a></p>
+</td>
+<td width="50%" valign="top">
+<h3>SEO Website Health Checker</h3>
+<p><img src="https://img.shields.io/badge/Early_stage-64748B?style=flat-square" alt="Early stage" /></p>
+<p>Planned tool for analyzing website health and on-page SEO.</p>
+<p><a href="https://github.com/anupdigitalgrowth/seo-audit-website-health-checker"><b>View repository</b></a></p>
+</td>
+</tr>
+</table>
 
-[Explore all repositories](https://github.com/anupdigitalgrowth?tab=repositories)
+<div align="center">
 
-## Practical Marketing Experience
+<a href="https://github.com/anupdigitalgrowth?tab=repositories"><img src="https://img.shields.io/badge/Explore_All_Repositories-2563EB?style=for-the-badge&logo=github&logoColor=white" alt="Explore All Repositories" /></a>
 
-### [PM Networking](https://pmnetworking.in/)
+</div>
 
-Supporting an IT education brand through student-focused educational content and social media activities.
+## Practical Experience
 
-- Plan content topics and create educational infographics, quizzes and promotional creatives.
-- Write platform-specific captions and develop reusable content formats.
-- Use AI-assisted workflows with human review and technical accuracy checks.
-- Maintain consistent visual branding and support structured publishing.
+### PM Networking — Educational Content & Social Media
+
+[Visit PM Networking](https://pmnetworking.in/)
+
+Supporting the digital presence of an IT education brand through audience-focused content and consistent visual branding.
+
+| Content & Creative | Marketing Execution |
+| :--- | :--- |
+| Educational infographics and networking notes | Topic research and content planning |
+| Interactive quizzes and social media creatives | Platform-specific captions and publishing support |
+| Promotional content and reusable formats | AI-assisted drafting and technical accuracy review |
 
 ## Business & Product Initiatives
 
-| Initiative | Focus |
-| :--- | :--- |
-| [Indian Digital Growth](https://idg.indiandigitalgrowth.workers.dev/) | Personal digital marketing and web solutions initiative for small businesses |
-| TrueSkillZone | Educational resources and subscription-based learning platform in development |
-| SocialPilot AI Studio | AI-assisted content creation and social media management platform in development |
-| Digital Study Notes | Educational resources and student community initiative |
+<table width="100%">
+<tr>
+<td width="50%" valign="top">
+<h3>Indian Digital Growth</h3>
+<p>Personal digital marketing initiative focused on website development, SEO and content solutions for small businesses.</p>
+<p><a href="https://idg.indiandigitalgrowth.workers.dev/"><b>Explore website</b></a></p>
+</td>
+<td width="50%" valign="top">
+<h3>TrueSkillZone</h3>
+<p>Subscription-based educational resources and career development platform.</p>
+<p><b>In development</b></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3>SocialPilot AI Studio</h3>
+<p>AI-assisted social media management and content creation platform.</p>
+<p><b>In development</b></p>
+</td>
+<td width="50%" valign="top">
+<h3>Digital Study Notes</h3>
+<p>Educational content, digital resources and student community development.</p>
+<p><b>Personal initiative</b></p>
+</td>
+</tr>
+</table>
 
-## Skills & Tools
+## Skills & Technology
 
-| Focus area | Practical work and learning |
-| :--- | :--- |
-| SEO & content | Keyword research, on-page SEO, content planning, website audits |
-| Social media | LinkedIn, Facebook, Instagram, captions, content calendars and creatives |
-| Web development | WordPress, Elementor, HTML, CSS, JavaScript, GitHub and Cloudflare |
-| AI workflows | ChatGPT, Gemini, prompt engineering, research, content drafting and human review |
-| Design | Canva, educational graphics and brand-consistent visual content |
-| Currently developing | GA4, Search Console, Tag Manager, Google Ads, Meta Ads and marketing analytics |
+**Marketing & Content**
 
-## My Approach
+<p>
+<img src="https://img.shields.io/badge/SEO-2563EB?style=for-the-badge&logo=google&logoColor=white" alt="SEO" />
+<img src="https://img.shields.io/badge/Content_Marketing-0D9488?style=for-the-badge" alt="Content Marketing" />
+<img src="https://img.shields.io/badge/Social_Media-7C3AED?style=for-the-badge" alt="Social Media" />
+<img src="https://img.shields.io/badge/Canva-00A5B5?style=for-the-badge&logo=canva&logoColor=white" alt="Canva" />
+</p>
 
-**Research → Strategy → Execution → Measurement → Optimization**
+**AI & Creative Workflows**
 
-I focus on understanding the audience, creating relevant content, documenting practical work and improving decisions through evidence. I distinguish practice projects and planned features from measured business results.
+<p>
+<img src="https://img.shields.io/badge/ChatGPT-107C65?style=for-the-badge" alt="ChatGPT" />
+<img src="https://img.shields.io/badge/Gemini-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini" />
+<img src="https://img.shields.io/badge/Prompt_Engineering-475569?style=for-the-badge" alt="Prompt Engineering" />
+<img src="https://img.shields.io/badge/AI_Workflows-0D9488?style=for-the-badge" alt="AI Workflows" />
+</p>
 
-## Connect
+**Web & Development**
 
-- [LinkedIn](https://www.linkedin.com/in/ak-neteng/)
-- [Live Portfolio Website](https://anupdigitalgrowth.github.io/Portfolio/)
-- [GitHub Portfolio](https://github.com/anupdigitalgrowth/Portfolio)
-- [Email](mailto:anupkumarsingh595@gmail.com)
+<p>
+<img src="https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white" alt="WordPress" />
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
+<img src="https://img.shields.io/badge/CSS3-2563EB?style=for-the-badge&logo=css&logoColor=white" alt="CSS3" />
+<img src="https://img.shields.io/badge/JavaScript-B7791F?style=for-the-badge&logo=javascript&logoColor=white" alt="JavaScript" />
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+<img src="https://img.shields.io/badge/Cloudflare-E8790D?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Cloudflare" />
+</p>
+
+**Currently Learning & Developing**
+
+<p>
+<img src="https://img.shields.io/badge/GA4-E37400?style=for-the-badge&logo=googleanalytics&logoColor=white" alt="GA4" />
+<img src="https://img.shields.io/badge/Search_Console-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="Search Console" />
+<img src="https://img.shields.io/badge/Tag_Manager-246FDB?style=for-the-badge&logo=googletagmanager&logoColor=white" alt="Tag Manager" />
+<img src="https://img.shields.io/badge/Google_Ads-4285F4?style=for-the-badge&logo=googleads&logoColor=white" alt="Google Ads" />
+<img src="https://img.shields.io/badge/Meta_Ads-0866FF?style=for-the-badge&logo=meta&logoColor=white" alt="Meta Ads" />
+</p>
+
+## My Digital Growth Workflow
+
+```mermaid
+flowchart LR
+    A[Research] --> B[Strategy] --> C[Execution] --> D[Measure] --> E[Optimize]
+    classDef blue fill:#1D4ED8,stroke:#93C5FD,color:#FFFFFF
+    class A,B,C,D,E blue
+```
+
+I prioritize audience research, practical implementation, human review and evidence-based improvement. Practice projects and planned features are distinguished from measured business results.
+
+---
+
+<div align="center">
+
+## Let's Build Something Meaningful
+
+Interested in digital marketing opportunities, AI projects or professional collaborations?
+
+<a href="https://anupdigitalgrowth.github.io/Portfolio/"><img src="https://img.shields.io/badge/Explore_My_Portfolio-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Explore My Portfolio" /></a>
+<a href="https://www.linkedin.com/in/ak-neteng/"><img src="https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" /></a>
+<a href="mailto:anupkumarsingh595@gmail.com"><img src="https://img.shields.io/badge/Email_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Me" /></a>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=110&section=footer&color=0:0B1F3A,60:1D4ED8,100:0891B2" alt="" />
+
+</div>
